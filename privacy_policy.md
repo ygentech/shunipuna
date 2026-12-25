@@ -4,7 +4,7 @@
 **Publisher:** YgenTech  
 **Application:** Shunipuna Recipe (`com.ygentech.recipe.shunipuna.ptymgq`)  
 **Contact Email:** shunipuna@ygentech.com  
-**Privacy Policy URL:** https://github.com/ygentech/shunipuna/blob/main/privacy_policy  
+**Privacy Policy URL:** https://github.com/ygentech/shunipuna/blob/main/privacy_policy.md
 
 YgenTech ("we," "us," or "our") operates the **Shunipuna Recipe** mobile application (the "App"). This Privacy Policy explains what information the App accesses, stores, and shares when you use local features, camera/photo import, the Recipe Assistant, Google Drive Backup, local file export/import, and optional Communities.
 
@@ -128,4 +128,4 @@ If you have questions, requests, or concerns about this Privacy Policy or your d
 
 **YgenTech**  
 Email: shunipuna@ygentech.com  
-Privacy Policy: https://github.com/ygentech/shunipuna/blob/main/privacy_policy
+Privacy Policy: https://github.com/ygentech/shunipuna/blob/main/privacy_policy.md
